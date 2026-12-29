@@ -32,7 +32,6 @@ Portfolio and case studies: [sajeed-ali-shaikh.pages.dev](https://sajeed-ali-sha
 ###
 
 - [Red Dunes Tourism](https://reddunestourism.com): custom WordPress block theme and plugin, live in five languages.
-- [Brandstock Media](https://brandstockmedia.com): Astro site with a lead system on Cloudflare Workers and D1.
 - ApplyTrack: Chrome extension (React 19, Vite, Tailwind CSS) that tracks job applications.
 
 ###
