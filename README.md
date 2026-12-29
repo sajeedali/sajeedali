@@ -6,7 +6,47 @@
 
 ###
 
-<p align="left">Full-stack web developer in Mumbai. I build with JavaScript, React, PHP, Python, Shopify and Cloudflare Workers. Currently sole developer for a UK e-commerce brand.<br><br>Portfolio and case studies: <a href="https://sajeed-ali-shaikh.pages.dev">sajeed-ali-shaikh.pages.dev</a></p>
+I take products from idea to live site and keep them running. Based in Mumbai, India.
+
+Portfolio and case studies: [sajeed-ali-shaikh.pages.dev](https://sajeed-ali-shaikh.pages.dev)
+
+###
+
+<h2 align="left">Experience:</h2>
+
+###
+
+**Senior Web Developer, AmourCoco Limited** (UK, remote) · February 2026 - Present
+- Sole developer. Moved the store from WooCommerce to Shopify and built a custom theme from scratch.
+- Built a sales dashboard on Cloudflare Workers and Python tools for the Shopify Admin GraphQL API.
+- Raised mobile PageSpeed from 60 to 93 on the homepage.
+
+**Associate Robotics Trainer, OMOTEC** (Mumbai) · April 2024 - December 2025
+
+**Freelance Web Developer** · October 2023 - March 2024
+
+###
+
+<h2 align="left">Recent Projects:</h2>
+
+###
+
+- [Red Dunes Tourism](https://reddunestourism.com): custom WordPress block theme and plugin, live in five languages.
+- [Brandstock Media](https://brandstockmedia.com): Astro site with a lead system on Cloudflare Workers and D1.
+- ApplyTrack: Chrome extension (React 19, Vite, Tailwind CSS) that tracks job applications.
+
+###
+
+<h2 align="left">Skills:</h2>
+
+###
+
+- **Languages:** JavaScript, Python, PHP, SQL, HTML, CSS, Liquid
+- **Front end:** React, Vite, Tailwind CSS, Bootstrap, Sass, Astro, accessibility
+- **Back end:** Cloudflare Workers, D1, KV, REST and GraphQL APIs, webhooks
+- **E-commerce and CMS:** Shopify, WordPress, WooCommerce
+- **Testing and tools:** Git, Puppeteer, Node.js test runner, Chrome DevTools, Linux
+- **AI tools:** Claude Code, OpenAI Codex, Google Antigravity
 
 ###
 
