@@ -74,6 +74,34 @@ Portfolio and case studies: [sajeed-ali-shaikh.pages.dev](https://sajeed-ali-sha
   <img src="https://skillicons.dev/icons?i=github" height="30" alt="github logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/postman/FF6C37" height="30" alt="postman logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/vite/646CFF" height="30" alt="vite logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="tailwind css logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/astro/BC52EE" height="30" alt="astro logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" height="30" alt="node.js logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/cloudflareworkers/F38020" height="30" alt="cloudflare workers logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/sqlite/0F80CC" height="30" alt="sqlite logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/graphql/E10098" height="30" alt="graphql logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/shopify/7AB55C" height="30" alt="shopify logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/wordpress/21759B" height="30" alt="wordpress logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/woocommerce/96588A" height="30" alt="woocommerce logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/puppeteer/40B5A4" height="30" alt="puppeteer logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/linux/FCC624" height="30" alt="linux logo"  />
 </div>
 
 ###
@@ -85,9 +113,6 @@ Portfolio and case studies: [sajeed-ali-shaikh.pages.dev](https://sajeed-ali-sha
 <div align="center">
   <a href="https://www.linkedin.com/in/sajeed-ali-shaikh" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://twitter.com/saj33dali" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
   </a>
   <a href="mailto:saj33d739@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
