@@ -16,7 +16,7 @@ Portfolio and case studies: [sajeed-ali-shaikh.pages.dev](https://sajeed-ali-sha
 
 ###
 
-**Senior Web Developer, AmourCoco Limited** (UK, remote) · February 2026 - Present
+**Senior Web Developer, AmourCoco Limited** (UK, remote) · January 2026 - Present
 - Sole developer. Moved the store from WooCommerce to Shopify and built a custom theme from scratch.
 - Built a sales dashboard on Cloudflare Workers and Python tools for the Shopify Admin GraphQL API.
 - Raised mobile PageSpeed from 60 to 93 on the homepage.
