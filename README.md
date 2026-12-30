@@ -32,7 +32,9 @@ Portfolio and case studies: [sajeed-ali-shaikh.pages.dev](https://sajeed-ali-sha
 ###
 
 - [Red Dunes Tourism](https://reddunestourism.com): custom WordPress block theme and plugin, live in five languages.
-- ApplyTrack: Chrome extension (React 19, Vite, Tailwind CSS) that tracks job applications.
+- [ApplyTrack](https://github.com/sajeedali/applytrack): Chrome extension (React 19, Vite, Tailwind CSS) that tracks job applications.
+- [Uptime Monitor](https://github.com/sajeedali/uptime-monitor): scheduled website checks, response times and incident history on Cloudflare Workers, D1 and React.
+- [Invoice Studio](https://github.com/sajeedali/invoice-studio): invoices, quotes and receipts in the browser, in plain JavaScript. Works offline.
 
 ###
 
